@@ -1,5 +1,7 @@
 # Machine Learning Methods — Laboratory Course
 
+**GitHub:** [carlbredly/MACHINE-LEARNING-METHODS](https://github.com/carlbredly/MACHINE-LEARNING-METHODS)
+
 A collection of **Jupyter notebooks** covering **tabular analytics**, **time-series forecasting**, **NLP preprocessing**, **classic text representations**, **embedding visualization**, and **neural text classification**. Each lab is self-contained and includes code, methodology notes, and outputs.
 
 ---
