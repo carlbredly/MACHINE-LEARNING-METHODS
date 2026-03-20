@@ -36,7 +36,23 @@ A collection of **Jupyter notebooks** covering **tabular analytics**, **time-ser
 ## Requirements
 
 - **Python** 3.10+ recommended  
-- **Jupyter** (Notebook or VS Code / Cursor)  
+- **Jupyter** — labs are `.ipynb` files designed to run in **Jupyter Notebook**, **JupyterLab**, or any editor with a Jupyter kernel (e.g. VS Code, Cursor).  
+
+Install Jupyter in your environment if needed:
+
+```bash
+pip install notebook jupyterlab
+```
+
+Then start the classic UI or JupyterLab from the **repository root** (so relative paths to CSVs and assets resolve correctly):
+
+```bash
+jupyter notebook
+# or
+jupyter lab
+```
+
+Open the desired `labN/*.ipynb` in the browser, select the correct Python kernel, and run cells top to bottom.
 
 Install dependencies **per notebook** — most begin with a `%pip install ...` cell listing the packages needed for that assignment. Typical stack across labs:
 
@@ -62,11 +78,11 @@ Some files are **large** (>50 MB). Cloning may take time; consider [Git LFS](htt
 
 ## How to run
 
-1. Clone the repository and open it in your editor.  
-2. Create a **virtual environment** (recommended):  
-   `python -m venv .venv` then activate it.  
-3. Open a lab notebook and run cells **from top to bottom**, starting with any install cell.  
-4. For Lab 6, place the Kaggle dataset on disk and update **`DATA_ROOT`**.
+1. Clone the repository.  
+2. Create a **virtual environment** (recommended): `python -m venv .venv`, then activate it.  
+3. **With Jupyter:** install `notebook` or `jupyterlab`, `cd` to this repo, run `jupyter notebook` or `jupyter lab`, open a lab `.ipynb`, choose your venv kernel, run **Run All** or cells sequentially from the first install cell.  
+4. **With VS Code / Cursor:** open the repo folder, open an `.ipynb`, pick the same interpreter / kernel as your venv, run cells in order.  
+5. For Lab 6, place the Kaggle dataset on disk and update **`DATA_ROOT`** in the notebook.
 
 ---
 
